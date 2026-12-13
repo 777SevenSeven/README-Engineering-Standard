@@ -1,6 +1,6 @@
-# README Types: Three Specialized Models
+# README Types: Specialized Models
 
-The standard recognizes that not every README has the same purpose.
+The standard recognizes that not every README has the same purpose — and that some projects serve **multiple audiences at once** (users, developers, professional evaluators). When dual purpose is intentional, the README must serve both without becoming a dashboard.
 
 ## A. Project README
 
@@ -51,6 +51,44 @@ Recommended order:
 9. Methodology
 10. Contribution
 11. Privacy and license
+
+## D. Product / Software Case Study README
+
+**Priority: prove product judgment — problem, distribution, adoption, engagement, evolution — alongside engineering quality.**
+
+Use when a project has real users, distribution channels and product decisions worth evidencing (published extensions/apps, products with analytics, shipped experiments). This is *not* for every project — it applies when market evidence exists.
+
+Recommended order:
+
+1. Identity + distribution badges/links (stores, platforms)
+2. Product snapshot — headline adoption metrics with date + source
+3. Problem & value proposition
+4. Demo (GIF/screenshots when available)
+5. Features
+6. How it works (architecture/flow)
+7. Product analytics — acquisition, adoption, engagement, evolution
+8. Installation & usage
+9. Privacy, security & limitations
+10. Roadmap & community
+11. Project resources (releases, docs, license, metric sources)
+
+Evaluation matrix — what evidence each dimension should show (see `product-evidence.md`):
+
+| Dimension | Evidence expected |
+|---|---|
+| Problem discovery | Problem and target audience |
+| Value proposition | Benefit delivered |
+| Distribution | Channels and platforms |
+| Acquisition | Where users come from |
+| Activation | First successful use |
+| Adoption | Installs and active users |
+| Engagement | Actual utilization |
+| Retention | Users staying over time |
+| Product evolution | Decisions and changes shipped |
+| Feedback | Requests and reported issues |
+| Outcomes | Measurable results |
+
+> Historical data, charts and detailed methodology belong in `docs/analytics/` — the README is the storefront, not the dashboard.
 
 ## Other types (brief)
 

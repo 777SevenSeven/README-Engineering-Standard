@@ -73,6 +73,7 @@ What it does, why it exists, who it serves, maturity/status, main functionality,
 | **G. Discoverability** | Name, description, topics, H1, opening, headings, links, terminology communicate the subject |
 | **H. Accessibility** | Heading hierarchy, alt text, link labels, table complexity, color dependence, badge descriptions, media alternatives, readability |
 | **I. Maintenance & consistency** | Reflects current project? Outdated instructions? Broken references? Contradictory docs? Maintenance responsibilities? Doc changes needed with code changes? |
+| **J. Product evidence** *(when the project has real users/distribution)* | Problem→value→distribution→acquisition→adoption→engagement→retention→evolution chain evidenced? Metrics have definition+source+date+limitations? See `standards/product-evidence.md`. Dual-audience serving (users vs evaluators)? |
 
 **Delegation rule:** for dimensions G and H, invoke the sibling skills rather than duplicating their checklists:
 

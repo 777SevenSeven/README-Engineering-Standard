@@ -44,6 +44,7 @@ Identify the type **before** writing:
 | `standards/linking.md` | When inserting references |
 | `standards/badges-and-topics.md` | When adding badges or topics |
 | `standards/metrics-and-evidence.md` | When presenting numbers |
+| `standards/product-evidence.md` | When the project has real users/distribution (product dimension) |
 | `standards/content-formatting.md` | When choosing tables, lists, details blocks |
 | `standards/file-architecture.md` | When organizing the repository |
 | `standards/readme-types.md` | When selecting the README model |
@@ -70,7 +71,7 @@ Specialized agent modules invoked on demand:
 |---|---|
 | `/SEO` (`skills/seo/SKILL.md`) | Discoverability: repo metadata, topics, keywords, README opening, external SEO, measurement |
 | `/Acessibilidade` (`skills/accessibility/SKILL.md`) | Accessibility: WCAG 2.2-based review of Markdown, images, media, links, `ACCESSIBILITY.md` |
-| `/review` (`skills/review/SKILL.md`) | Audit: evidence-based review of repos/READMEs — read-only by default, orchestrates `/SEO` + `/Acessibilidade` |
+| `/review` (`skills/review/SKILL.md`) | Audit: evidence-based review of repos/READMEs — read-only by default, 10 dimensions, orchestrates `/SEO` + `/Acessibilidade` |
 | `/README` (`skills/readme/SKILL.md`) | Structure, content and presentation — the base standard |
 
 SEO and accessibility are complementary, not competing: SEO optimizes being **found**; accessibility guarantees the found content can be **understood and used**.

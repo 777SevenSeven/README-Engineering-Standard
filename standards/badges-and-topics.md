@@ -17,6 +17,24 @@ Build · Tests · Coverage · License · Version · Release · Deployment · Pac
 - Prefer badges that update automatically (CI, package registries).
 - Third-party badges must have verifiable origins.
 
+### Badge strategy — four information groups (v2.1)
+
+Choose badges consciously per audience, not by quota. Typical groups:
+
+| Group | Examples | Audience served |
+|---|---|---|
+| **Engineering** | Manifest V3, language, CI status, version | Developers/evaluators |
+| **Distribution** | "Available on Chrome/Edge/Firefox" with store links | Users wanting to install |
+| **Product** | WAU, cumulative installs, adoption date | Evaluators of product judgment |
+| **Trust** | License, "No data collection", docs, community | Privacy-conscious users |
+
+Rules of thumb:
+
+- Distribution badges should be **links to the actual stores**, not static shields.
+- Product metrics deserve a **snapshot table with date+source**, not badge numbers — badges compress context away.
+- A badge that doesn't answer "so what?" for its audience is decoration (VIS-003 logic applies to badges too).
+- Header real estate is finite: identity + distribution first, then 1–2 technical/trust badges; product numbers live in a snapshot section.
+
 ```markdown
 # Project Name
 

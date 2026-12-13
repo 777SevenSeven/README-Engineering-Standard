@@ -46,6 +46,7 @@ No universal template. Adapt to project type:
 | Documentation collection | Categories, navigation, classification, contribution |
 | Portfolio project | Problem, solution, role, implementation, evidence, results |
 | Profile README | Identity, interests, projects, relevant achievements |
+| Product / case study | Real users + distribution → add product snapshot, analytics, evolution (`standards/product-evidence.md`) |
 
 Include only sections that provide value to the intended audience.
 
