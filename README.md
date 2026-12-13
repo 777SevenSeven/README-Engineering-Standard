@@ -54,7 +54,10 @@ Identify the type **before** writing:
 | `templates/` | When starting a README |
 | `checklists/quality-gate.md` | Before finishing |
 | `checklists/seo-quality-gate.md` | When running the `/SEO` module |
+| `checklists/accessibility-gate.md` | When running the `/Acessibilidade` module |
 | `standards/seo-discoverability.md` | When optimizing discoverability |
+| `standards/markdown-accessibility.md` | When reviewing accessibility |
+| `skills/accessibility/SKILL.md` | When invoked as `/Acessibilidade` |
 | `skills/seo/SKILL.md` | When invoked as `/SEO` |
 | `research/` | To check the evidence behind any rule (incl. `seo-*` files) |
 | `examples/anti-patterns/` | When reviewing recurring problems |
@@ -66,9 +69,12 @@ Specialized agent modules invoked on demand:
 | Command | Responsibility |
 |---|---|
 | `/SEO` (`skills/seo/SKILL.md`) | Discoverability: repo metadata, topics, keywords, README opening, external SEO, measurement |
+| `/Acessibilidade` (`skills/accessibility/SKILL.md`) | Accessibility: WCAG 2.2-based review of Markdown, images, media, links, `ACCESSIBILITY.md` |
 | `/README` (this standard) | Structure, content and presentation of READMEs |
 
-Planned: `/ACCESSIBILITY`, `/REVIEW`.
+Planned: `/REVIEW`.
+
+SEO and accessibility are complementary, not competing: SEO optimizes being **found**; accessibility guarantees the found content can be **understood and used**.
 
 Key SEO insight encoded in the module: GitHub's default repository search covers **name, description and topics** — README content requires the `in:readme` qualifier. Metadata therefore comes before README optimization.
 

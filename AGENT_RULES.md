@@ -37,7 +37,8 @@ The README must serve its intended audience, not merely look visually impressive
 ## On-demand modules
 
 - **`/SEO`** (`skills/seo/SKILL.md`): when asked to optimize discoverability, keywords, topics, repo description or search visibility. Follow its P0→P2 priority: metadata (name/description/topics) first, then README opening, then content, then external, then measurement. Never sacrifice readability/credibility for keywords.
-- **`/ACCESSIBILITY`, `/REVIEW`**: planned modules.
+- **`/Acessibilidade`** (`skills/accessibility/SKILL.md`): when asked to review or improve accessibility. WCAG 2.2-based; fix P0 barriers first (info trapped in images/color/media, missing alt text). Never invent alt text or accessibility claims.
+- **`/REVIEW`**: planned module.
 
 ## Before editing
 

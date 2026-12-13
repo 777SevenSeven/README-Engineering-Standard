@@ -1,5 +1,7 @@
 # Framework: Documentation Accessibility
 
+> For the full agent module see `skills/accessibility/SKILL.md` (`/Acessibilidade`) and `standards/markdown-accessibility.md`.
+
 Sources: WCAG 2.2 (w3.org/TR/wcag), Google Developer Documentation Style Guide — Accessibility.
 
 ## Why it is Layer 1
