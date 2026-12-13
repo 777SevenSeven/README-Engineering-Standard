@@ -119,6 +119,8 @@ If a check cannot be performed, disclose the limitation.
 
 **No universal numerical limits** for sections, links, badges, images, GIFs or words. Editorial defaults live in `standards/quantitative-guidelines.md` — heuristics, not rules. Let project complexity and purpose decide.
 
+Detailed standards live in `standards/` — including `navigation-and-toc.md` (when/how to build TOCs and quick-navigation, plus the Information Findability test) and `product-evidence.md` (product/case-study dimension). Load them on demand.
+
 ## Output and implementation
 
 - Creating: deliver complete Markdown, preserve valid repo paths, placeholders only when info is genuinely unavailable — identify placeholders needing author confirmation.

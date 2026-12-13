@@ -40,6 +40,7 @@ Identify the type **before** writing:
 | `standards/core-principles.md` | Always — the non-negotiable layer |
 | `standards/quantitative-guidelines.md` | When deciding element quantities |
 | `standards/information-architecture.md` | When creating/reorganizing sections or indexes |
+| `standards/navigation-and-toc.md` | When building TOC/quick-navigation or testing findability |
 | `standards/visual-guidelines.md` | When working with images, GIFs, videos |
 | `standards/linking.md` | When inserting references |
 | `standards/badges-and-topics.md` | When adding badges or topics |

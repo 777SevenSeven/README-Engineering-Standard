@@ -39,6 +39,8 @@ Reference structure, not an obligation. Skip what doesn't apply; reorder to matc
 
 ## When to create a manual index — revised in v2.0
 
+> For full navigation types, placement, hierarchy and validation rules see `navigation-and-toc.md`.
+
 > **Important:** GitHub already auto-generates an **Outline** (table of contents) from Markdown headings on every rendered README. A manual TOC that merely repeats the headings adds little.
 
 | Situation | Manual index |

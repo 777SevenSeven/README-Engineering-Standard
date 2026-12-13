@@ -65,7 +65,7 @@ What it does, why it exists, who it serves, maturity/status, main functionality,
 | Dimension | What to check |
 |---|---|
 | **A. Purpose & positioning** | Purpose clear? Value understandable? Audience identifiable? Capabilities accurate? Status clear? |
-| **B. Information architecture** | Logical organization? Sections locatable? Consistent hierarchy? Duplicates? Right for project type? |
+| **B. Information architecture** | Logical organization? Sections locatable? Consistent hierarchy? Duplicates? Right for project type? Apply the **Information Findability test** (`standards/navigation-and-toc.md` §6): can each audience find its content in seconds? Is manual navigation (type A/B/C) warranted? |
 | **C. Content completeness** | Overview, functionality, install/access, usage examples, requirements, config, limitations, support, contribution, license — as applicable, not all required |
 | **D. Technical accuracy** | Commands match project? Install current? Dependencies exist? Features implemented? Examples match code? Links valid? Metrics evidenced? Outdated claims flagged? **Accuracy precedes presentation.** |
 | **E. Readability & editorial** | Clear language, consistent terms, organized paragraphs, actionable instructions, descriptive headings, no needless repetition, audience fit |
