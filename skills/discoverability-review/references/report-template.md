@@ -11,7 +11,9 @@ How the project is currently discoverable (name, description, topics, README sur
 | Keyword / phrase | Intent type (problem/solution/feature/category/alternative) | Layer (primary/golden/supporting/avoid) | Relevance | Competition | Evidence (repos/topics/listings found) | Recommendation |
 |---|---|---|---|---|---|---|
 
-Tag each phrase with its **intent type** and note whether it was user-mined (real phrasing) or technically derived. Include the queries/sources used and consultation dates. After the table, state: which keyword deserves highest priority and why, plus where each keyword should be distributed (repo metadata, topics, README, store fields, directories). Never call a keyword "golden" without demand evidence — repo counts are not search volume.
+Tag each phrase with its **intent type** and note whether it was user-mined (real phrasing) or technically derived. Include the queries/sources used and consultation dates.
+
+**When international analysis applies**, add a market table: market · search language · demand evidence · competition · existing audience · recommended localized keywords · priority. After the table, state: which keyword deserves highest priority and why, plus where each keyword should be distributed (repo metadata, topics, README, store fields, directories). Never call a keyword "golden" without demand evidence — repo counts are not search volume.
 
 ## C. Competitive benchmark
 

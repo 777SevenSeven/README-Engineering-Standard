@@ -1,6 +1,6 @@
 ---
 name: discoverability-review
-description: Evidence-based discoverability research for GitHub repositories and software products — keyword research validated against real GitHub repos and extension marketplaces, competitive benchmarking, topic analysis, and README/metadata opportunities. Use when asked to research keywords, improve discoverability, analyze competition, optimize topics/names/descriptions, or audit how a project can be found, or when the user invokes /discoverability-review. Never modifies topics or README before presenting evidence and recommendations.
+description: Evidence-based discoverability research for GitHub repositories and software products — keyword research validated against real GitHub repos and extension marketplaces, search-intent mining, competitor intelligence, international market analysis, topic analysis, and README/metadata opportunities. Use when asked to research keywords, improve discoverability, analyze competition, optimize topics/names/descriptions, or audit how a project can be found, or when the user invokes /discoverability-review. Never modifies topics or README before presenting evidence and recommendations.
 ---
 
 # Discoverability Review
@@ -65,6 +65,8 @@ After raw keyword discovery, run the competitive layer (`references/keyword-inte
 
 **2c. Competitor intelligence** (`references/competitor-intelligence.md`) — benchmark competitor names, descriptions, tags/topics, screenshots, ratings and positioning angles. Apply the causality rule: metadata patterns are correlation, not proven cause — require recurring patterns across successful competitors plus counter-evidence searches before recommending adoption.
 
+**2d. International market intelligence** (`references/international-market-intelligence.md`) — when the product has multi-country potential: identify candidate markets (extension adoption × niche relevance × store ecosystem), analyze existing audience by country/language from store analytics, and run intent mining **in local languages** — literal translations rarely match real queries. Distinguish user country / browser locale / search language / listing language. Produce a market-opportunity ranking and localized keyword recommendations; never assume the largest market is the best first market.
+
 ### 3. Classify findings
 
 | Classification | Meaning |
@@ -128,6 +130,7 @@ After each review: record patterns found, recommendations that proved useful, go
 - `references/search-intent-mining.md` — mining real user phrasing (problem/solution/feature/category/alternative) across search engines, stores and forums
 - `references/competitor-intelligence.md` — competitor metadata benchmarking with causality discipline
 - `references/ai-discoverability.md` — legitimate AI comprehension optimization; prompt injection prohibited
+- `references/international-market-intelligence.md` — geographic market discovery, multilingual intent mining, localization opportunity scoring
 - `references/report-template.md` — full report structure
 - `research/discoverability-sources.md` — official sources incl. Repo-Topix
 - Sibling skills: `/seo` (apply findings), `/review` (audit), `/readme` (implement)
