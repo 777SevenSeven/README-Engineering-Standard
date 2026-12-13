@@ -1,6 +1,6 @@
 # Framework: Documentation Accessibility
 
-> For the full agent module see `skills/accessibility/SKILL.md` (`/Acessibilidade`) and `standards/markdown-accessibility.md`.
+> For the full agent module see `skills/accessibility/SKILL.md` (`/Acessibilidade`) and its `references/`.
 
 Sources: WCAG 2.2 (w3.org/TR/wcag), Google Developer Documentation Style Guide — Accessibility.
 

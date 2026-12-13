@@ -1,51 +1,54 @@
-# /SEO — GitHub Repository SEO & Discoverability
+---
+name: seo
+description: Optimize GitHub repositories for discoverability — repository name, About description, GitHub Topics, README opening, keywords, headings, links, alt text, Social Preview and traffic measurement. Use when asked to improve search visibility, SEO, discoverability, keywords, topics, or repo description, or when the user invokes /SEO. Based on GitHub Docs and Google Search Central; never sacrifices readability or credibility for keywords.
+---
 
-> Invoke with: `/SEO` or "apply README Engineering Standard — SEO module"
+# SEO — GitHub Repository Discoverability
 
-## Mission
-
-Optimize GitHub repositories for **internal GitHub discoverability**, **external search-engine visibility** and **qualified visitor engagement**.
-
-SEO must improve the ability of the intended audience to find and understand a repository. **Never sacrifice accuracy, readability or credibility for keyword placement.**
+Optimize GitHub repositories for internal GitHub discoverability, external search-engine visibility and qualified visitor engagement — for the *right* audience, accurately.
 
 ## Priority hierarchy
 
 | Priority | Surface | Why |
 |---|---|---|
-| **P0** | Repository metadata — name, About description, Topics | Participates in GitHub's *default* repository search |
+| **P0** | Repository metadata — name, About description, Topics | In GitHub's *default* repo search |
 | **P0** | README opening — H1, first paragraph, value proposition | First thing humans and crawlers read |
-| **P1** | Content — keyword research, headings, terminology, links, alt text | Relevance signals for `in:readme` search and Google |
-| **P1** | External discoverability — references, community, Social Preview | Off-platform authority and share appearance |
-| **P2** | Measurement — traffic, visitors, referring sites | Verify the work actually helped |
+| **P1** | Content — keyword research, headings, terminology, links, alt text | `in:readme` search + Google relevance |
+| **P1** | External — references, community participation, Social Preview | Off-platform authority and share appearance |
+| **P2** | Measurement — traffic, visitors, referring sites | Verify it helped |
 
-> **Key technical distinction:** GitHub's default repo search covers name, description and topics. README content requires the explicit `in:readme` qualifier. This is why metadata comes first.
+> **Key technical fact:** GitHub's default repository search covers name, description and topics. README content requires the explicit `in:readme` qualifier — which is why metadata comes first.
 
-## Detailed reference
+## Workflow
 
-- `standards/seo-discoverability.md` — full rules for name, description, topics, keywords, README optimization, external SEO, anti-patterns, measurement
+1. **Inspect** — repo contents, actual purpose, existing name/description/topics, README opening.
+2. **Research** — target audience and community terminology via GitHub Search, github.com/topics, Google Trends. Volume ≠ relevance.
+3. **Metadata (P0)** — evaluate name (descriptive, not keyword-stuffed); rewrite About description as `[subject] + [purpose] + [contents] + [differentiator]`; recommend 5–10 Topics across subject/technology/purpose/domain/ecosystem (hard limits: 20 topics, 50 chars, lowercase+hyphens).
+4. **README opening (P0)** — descriptive H1 with subject; opening paragraph states what it offers in searchable language.
+5. **Content (P1)** — distribute one primary + secondary keywords naturally; specific descriptive headings (never generic or keyword-only); descriptive anchor text; contextual alt text; keep essentials as text.
+6. **External (P1)** — Social Preview (repo settings: recognizable name, legible thumbnail, consistent identity); legitimate references/community participation.
+7. **Validate** — run `checklists/seo-quality-gate.md` (22 checks); confirm no spam practices.
+8. **Report** — changes made + remaining opportunities + baseline metrics for future comparison.
+
+## You do NOT control on github.com pages
+
+HTML `<title>`, meta description, canonical URL, robots directives, Open Graph tags — GitHub manages these. Never add HTML meta tags to Markdown expecting ranking effects; Google ignores the keywords meta tag.
+
+## Prohibited
+
+Keyword stuffing · irrelevant Topics · artificial link building · hidden keyword text · invented metrics · misleading descriptions · SEO-only headings · copied documentation · guaranteed-ranking claims · renaming established repos just for keywords.
+
+## Reporting
+
+Summarize: metadata changes, README changes, topics recommended, remaining opportunities, baseline traffic snapshot (views/unique visitors/referring sites via Insights).
+
+## References (load on demand)
+
+- `references/discoverability.md` — full rules: name, description formula, topic groups, keyword categories, README optimization table, external SEO boundaries, anti-patterns, myths
 - `checklists/seo-quality-gate.md` — 22-point pre-flight checklist
 - `research/seo-sources.md` — official sources
-- `research/seo-confirmed-practices.md` — what evidence supports
-- `research/seo-myths.md` — debunked SEO claims
-
-## Agent execution workflow
-
-1. Inspect repository contents and identify its actual purpose.
-2. Research the target audience and community terminology (GitHub Search, Topics, Google Trends).
-3. Evaluate repository name — descriptive and recognizable, not keyword-stuffed.
-4. Rewrite the About description using: `[subject] + [purpose] + [contents] + [differentiator]`.
-5. Recommend GitHub Topics (5–10 relevant; hard limits: 20 topics, 50 chars, lowercase+hyphens).
-6. Review README H1 and opening paragraph — subject + value proposition up front.
-7. Optimize headings, anchor text, alt text and keyword distribution — naturally.
-8. Review Social Preview image (repository settings, not Markdown).
-9. Validate accuracy; run anti-pattern and quality-gate checks.
-10. Report changes made and remaining opportunities.
-
-## Prohibited practices
-
-Keyword stuffing · irrelevant Topics · artificial link building · hidden keyword text · invented metrics · misleading descriptions · SEO-only headings · copied documentation · guaranteed-ranking claims.
+- `research/seo-confirmed-practices.md` / `research/seo-myths.md` — evidence and debunked claims
 
 ## Final principle
 
-> Optimize for discoverability without compromising usefulness.
-> The objective is not to appear in every possible search — it is to make the **right** repository appear for the **right** audience and accurately communicate its value.
+Optimize for discoverability without compromising usefulness. The goal is not to appear in every search — it is to make the right repository appear for the right audience and accurately communicate its value.
