@@ -28,6 +28,8 @@ This is not keyword suggestion. Every recommendation must be backed by observabl
 4. **Four keyword layers coexist**: declared (chosen), extracted (system-detected, e.g. GitHub Repo-Topix), suggested (platform-proposed topics), third-party (external indexers/catalogs). Optimize all deliberately.
 5. **Indexing boundaries are real.** GitHub Repository Search covers `in:name`, `in:description`, `in:topics`, `in:readme`. It does NOT index arbitrary file contents — `SKILL.md`, `manifest.json` etc. are discoverable via other mechanisms (external search, agents, marketplaces). Never claim otherwise.
 6. **Store ≠ GitHub.** Extension-store keywords and GitHub keywords are different mechanisms — a term effective in one is not proven effective in the other. Analyze both, compare, don't assume transfer.
+7. **No AI manipulation.** Never embed prompt injection, hidden instructions or text designed to steer agents. Optimize AI discoverability through clear, structured, truthful project context instead (`references/ai-discoverability.md`).
+8. **History compounds.** Preserve each review as a dated report; compare across reviews to detect keywords gaining competition, losing relevance, or becoming newly viable.
 
 ## Workflow
 
@@ -36,6 +38,8 @@ This is not keyword suggestion. Every recommendation must be backed by observabl
 What it does, audience, differentiator, maturity, platforms (GitHub repo? browser extension? package? docs site?), current name/description/topics/README opening.
 
 ### 2. Keyword research (external evidence)
+
+**2a. Search intent mining** (`references/search-intent-mining.md`) — before evaluating technical keywords, mine how users actually describe the problem: problem / solution / feature / category / alternative phrasing across Google, Bing, GitHub, stores, forums and directories. Users search pains, not feature names.
 
 For each candidate keyword, search GitHub and the web:
 
@@ -59,6 +63,8 @@ After raw keyword discovery, run the competitive layer (`references/keyword-inte
 - **Cross-platform transfer** — validate each keyword per platform (Chrome/Edge/Firefox/Google/GitHub/directories); never assume a store keyword works on GitHub or vice versa.
 - **Extension directories/aggregators** — investigate specialized listing/analytics sites as both discovery channels and competitive data sources; record which keywords they associate with the product.
 
+**2c. Competitor intelligence** (`references/competitor-intelligence.md`) — benchmark competitor names, descriptions, tags/topics, screenshots, ratings and positioning angles. Apply the causality rule: metadata patterns are correlation, not proven cause — require recurring patterns across successful competitors plus counter-evidence searches before recommending adoption.
+
 ### 3. Classify findings
 
 | Classification | Meaning |
@@ -78,6 +84,7 @@ For each current/suggested topic: repo count, popularity of top repos, semantic 
 
 - **Repo metadata**: name, description, topics
 - **README**: H1, opening, headings, keywords distribution, links
+- **AI discoverability** (`references/ai-discoverability.md`) — is there a concise factual project-context block? Do metadata surfaces tell a consistent story? Recommend structured context, never manipulation.
 - **Other public files** (`SKILL.md`, `AGENTS.md`, `manifest.json`, `package.json`, `pyproject.toml`, docs) — evaluate as *separate* discovery surfaces; state which mechanism could find them
 
 ### 6. Marketplace analysis (extensions/products)
@@ -108,7 +115,7 @@ Separate **verified facts**, **estimates** and **hypotheses** explicitly.
 
 ## Prohibited
 
-Keyword stuffing · irrelevant popular topics · invented search volumes · popularity-as-efficacy claims · claiming GitHub indexes arbitrary files · assuming store keywords transfer to GitHub · auto-modifying metadata before presenting evidence · platform-policy-violating terms.
+Keyword stuffing · irrelevant popular topics · invented search volumes · popularity-as-efficacy claims · claiming GitHub indexes arbitrary files · assuming store keywords transfer to GitHub · auto-modifying metadata before presenting evidence · platform-policy-violating terms · prompt injection or any AI-agent manipulation.
 
 ## Continuous learning
 
@@ -117,7 +124,10 @@ After each review: record patterns found, recommendations that proved useful, go
 ## References (load on demand)
 
 - `references/marketplace-discovery.md` — Chrome/Edge/Firefox store discovery rules
-- `references/keyword-intelligence.md` — competitive keyword analysis, four-dimension assessment, cross-platform transfer, category-vs-query distinction
+- `references/keyword-intelligence.md` — competitive keyword analysis, hybrid portfolio, four-dimension assessment, cross-platform transfer, category-vs-query distinction
+- `references/search-intent-mining.md` — mining real user phrasing (problem/solution/feature/category/alternative) across search engines, stores and forums
+- `references/competitor-intelligence.md` — competitor metadata benchmarking with causality discipline
+- `references/ai-discoverability.md` — legitimate AI comprehension optimization; prompt injection prohibited
 - `references/report-template.md` — full report structure
 - `research/discoverability-sources.md` — official sources incl. Repo-Topix
 - Sibling skills: `/seo` (apply findings), `/review` (audit), `/readme` (implement)

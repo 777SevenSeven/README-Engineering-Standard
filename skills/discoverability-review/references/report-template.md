@@ -8,15 +8,17 @@ How the project is currently discoverable (name, description, topics, README sur
 
 ## B. Keyword research & portfolio
 
-| Keyword | Layer (primary/golden/supporting/avoid) | Relevance | Competition | Evidence (repos/topics/listings found) | Recommendation |
-|---|---|---|---|---|---|
+| Keyword / phrase | Intent type (problem/solution/feature/category/alternative) | Layer (primary/golden/supporting/avoid) | Relevance | Competition | Evidence (repos/topics/listings found) | Recommendation |
+|---|---|---|---|---|---|---|
 
-Include the queries used and consultation dates. After the table, state: which keyword deserves highest priority and why, plus where each keyword should be distributed (repo metadata, topics, README, store fields, directories). Never call a keyword "golden" without demand evidence — repo counts are not search volume.
+Tag each phrase with its **intent type** and note whether it was user-mined (real phrasing) or technically derived. Include the queries/sources used and consultation dates. After the table, state: which keyword deserves highest priority and why, plus where each keyword should be distributed (repo metadata, topics, README, store fields, directories). Never call a keyword "golden" without demand evidence — repo counts are not search volume.
 
 ## C. Competitive benchmark
 
-| Project | Link | Stars | Forks | Watchers | Pattern worth noting |
-|---|---|---|---|---|---|
+| Project | Link | Positioning angle | Stars | Forks | Watchers | Pattern worth noting (corroborated or speculative?) |
+|---|---|---|---|---|---|---|
+
+For each pattern identified, state whether it is **corroborated** (recurs across multiple successful competitors) or **speculative** (single observation / possible confounders like age or external distribution).
 
 ## D. GitHub Topics
 
