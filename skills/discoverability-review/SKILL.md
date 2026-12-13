@@ -53,6 +53,8 @@ After raw keyword discovery, run the competitive layer (`references/keyword-inte
 
 - **Competitive analysis** — for each candidate term: number of competing repos/extensions, top competitors and positions, their popularity signals, how they use the term across titles/descriptions/READMEs/topics/store metadata, and whether they solve the same problem.
 - **Four-dimension assessment** — demand · competition · relevance · intent (+ discoverability potential) → comparative ranking: recommended / secondary / experimental / unsuitable.
+- **Hybrid portfolio** — never optimize around a single keyword or chase volume alone. Build three layers: **primary** (market reach, accepts competition), **golden** (low competition + demand evidence + high intent — never "golden" for few competitors alone), **supporting** (semantic coverage). Apply the demand×competition decision matrix; relevance/intent are mandatory filters. Repo counts ≠ search volume — label demand `[estimate]` when unmeasured.
+- **Platform distribution** — recommend where each keyword goes (name/description, topics, README, store listings, directories) without forcing every term everywhere.
 - **Category vs query** — distinguish market category labels ("Developer Tools", ~28k extensions) from actual user search queries; problem-oriented terms ("F12 not working") often beat category terms on intent-match and competition.
 - **Cross-platform transfer** — validate each keyword per platform (Chrome/Edge/Firefox/Google/GitHub/directories); never assume a store keyword works on GitHub or vice versa.
 - **Extension directories/aggregators** — investigate specialized listing/analytics sites as both discovery channels and competitive data sources; record which keywords they associate with the product.

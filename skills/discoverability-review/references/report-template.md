@@ -6,12 +6,12 @@ Use this structure for the final output. Mark every claim as **[verified]**, **[
 
 How the project is currently discoverable (name, description, topics, README surfaces, store listings) and the main limitations found.
 
-## B. Keyword research
+## B. Keyword research & portfolio
 
-| Keyword | Relevance | Competition | Evidence (repos/topics/listings found) | Recommendation |
-|---|---|---|---|---|
+| Keyword | Layer (primary/golden/supporting/avoid) | Relevance | Competition | Evidence (repos/topics/listings found) | Recommendation |
+|---|---|---|---|---|---|
 
-Include the queries used and consultation dates.
+Include the queries used and consultation dates. After the table, state: which keyword deserves highest priority and why, plus where each keyword should be distributed (repo metadata, topics, README, store fields, directories). Never call a keyword "golden" without demand evidence — repo counts are not search volume.
 
 ## C. Competitive benchmark
 
