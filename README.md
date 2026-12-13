@@ -116,6 +116,11 @@ Rules in `core-principles.md` carry IDs (`CORE-001`, `VIS-001`, `LINK-002`, `MET
 5. Run `checklists/creation.md`, then pass `checklists/quality-gate.md`.
 6. Run `scripts/validate_readme.py` for structural checks.
 
+## Sibling standards
+
+- [Growth-Engineering-Standard](https://github.com/777SevenSeven/Growth-Engineering-Standard) — market discovery, keywords, store listings, distribution execution (where to grow)
+- [Browser-Extension-Engineering-Standard](https://github.com/777SevenSeven/Browser-Extension-Engineering-Standard) — extension code quality: versioning, code-level i18n, accessibility, security, compatibility, testing (how well it's built)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
