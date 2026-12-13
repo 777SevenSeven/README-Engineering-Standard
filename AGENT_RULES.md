@@ -34,6 +34,11 @@ The README must serve its intended audience, not merely look visually impressive
 - **Topics**: 5–10 specific terms (editorial default; platform max is 20).
 - **Diátaxis**: when content outgrows its section, move it to the matching `docs/` quadrant and link.
 
+## On-demand modules
+
+- **`/SEO`** (`skills/seo/SKILL.md`): when asked to optimize discoverability, keywords, topics, repo description or search visibility. Follow its P0→P2 priority: metadata (name/description/topics) first, then README opening, then content, then external, then measurement. Never sacrifice readability/credibility for keywords.
+- **`/ACCESSIBILITY`, `/REVIEW`**: planned modules.
+
 ## Before editing
 
 - Inspect the existing README; preserve accurate information.

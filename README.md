@@ -53,8 +53,24 @@ Identify the type **before** writing:
 | `frameworks/` | For platform facts (GitHub Markdown), Diátaxis, WCAG |
 | `templates/` | When starting a README |
 | `checklists/quality-gate.md` | Before finishing |
-| `research/` | To check the evidence behind any rule |
+| `checklists/seo-quality-gate.md` | When running the `/SEO` module |
+| `standards/seo-discoverability.md` | When optimizing discoverability |
+| `skills/seo/SKILL.md` | When invoked as `/SEO` |
+| `research/` | To check the evidence behind any rule (incl. `seo-*` files) |
 | `examples/anti-patterns/` | When reviewing recurring problems |
+
+## Skills / commands
+
+Specialized agent modules invoked on demand:
+
+| Command | Responsibility |
+|---|---|
+| `/SEO` (`skills/seo/SKILL.md`) | Discoverability: repo metadata, topics, keywords, README opening, external SEO, measurement |
+| `/README` (this standard) | Structure, content and presentation of READMEs |
+
+Planned: `/ACCESSIBILITY`, `/REVIEW`.
+
+Key SEO insight encoded in the module: GitHub's default repository search covers **name, description and topics** — README content requires the `in:readme` qualifier. Metadata therefore comes before README optimization.
 
 ## Compliance levels
 
