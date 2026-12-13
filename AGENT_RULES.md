@@ -1,4 +1,4 @@
-# README Engineering Standard — Agent Rules
+# README Engineering Standard — Agent Rules (v2.0)
 
 ## Mission
 
@@ -6,80 +6,55 @@ Create and maintain GitHub README files that maximize **clarity, discoverability
 
 The README must serve its intended audience, not merely look visually impressive.
 
+## The three-layer model — read this first
+
+1. **Core Standard** (`standards/core-principles.md`): mandatory rules backed by GitHub Docs, Google Style Guide and WCAG. Violations are defects.
+2. **Editorial Defaults** (`standards/quantitative-guidelines.md`): heuristic quantities. Starting points — never rejection thresholds.
+3. **Contextual Overrides**: you may exceed any default when the content requires it, navigation stays clear, accessibility is preserved, and you can justify the decision in one sentence. Record the justification when exceeding a soft ceiling.
+
+> Never reject or penalize a README solely for exceeding an editorial number.
+
 ## Mandatory principles
 
-1. **Identify the repository type before writing**: Project, Profile, Knowledge/Catalog, Library/Framework, Research, Educational. Apply the corresponding architecture from `standards/readme-types.md`.
-2. Prioritize information according to visitor intent.
-3. Use concise, descriptive headings.
-4. Maintain a clear `H1 → H2 → H3` hierarchy.
-5. Avoid unnecessary sections, duplicated information and decorative content.
-6. Use images, GIFs and videos only when they communicate something text cannot communicate as effectively.
-7. Prefer evidence-based claims and dated metrics.
-8. Verify links, file paths, references and external resources.
-9. Preserve privacy; never expose credentials or personal documents.
-
-## Quantitative editorial defaults
-
-These are **editorial defaults, not absolute technical restrictions**:
-
-- 6–9 main sections (max 12 under normal circumstances)
-- 5–10 GitHub Topics
-- 3–8 internal tags per catalog item
-- 5–12 useful external links
-- 3–5 header badges
-- 1–2 images
-- 1 demonstration GIF when relevant
-- Up to 2 complementary charts
-- 1–2 linked video thumbnails
-- 2–3 heading levels
-
-**Never add content solely to satisfy a minimum.**
+1. **Identify the repository type before writing**: Project, Profile, Knowledge/Catalog, Library/Framework, Research, Educational. Apply `standards/readme-types.md`.
+2. Apply every applicable rule in `core-principles.md` (CORE/LINK/VIS/MET/A11Y/PRIV/MNT/WRT).
+3. Prioritize information by visitor intent; order content as: what → why → what it offers → how to try → how to use → how to contribute → how it works inside.
+4. Keep the README a **doorway**: essential info visible; deep docs in `docs/` organized by Diátaxis mode (`frameworks/diataxis.md`).
+5. Use images/GIFs/videos only when they communicate what text cannot — every visual must pass the informational-gain test (VIS-002/003).
+6. Prefer evidence-based claims and dated, sourced metrics (MET-001…003).
+7. Verify links, file paths and references (LINK-001).
+8. Preserve privacy; never expose credentials or personal documents (PRIV-001…003).
 
 ## Decision rules
 
-- Use a table of contents when document complexity justifies it (see `standards/section-architecture.md`).
-- Use generated indexes for frequently updated catalogs.
-- Use expandable `<details>` sections for secondary, repetitive content.
-- Use tables for structured comparisons and metadata.
-- Use lists for short, sequential or non-tabular information.
-- Place visual evidence next to the feature or claim it supports.
-- Place installation instructions before advanced usage.
-- Keep methodology and limitations visible.
-- Keep detailed documentation in `docs/` rather than overloading `README.md`.
-
-## Visual placement
-
-- **Banner**: after title and badges.
-- **Product screenshot**: near overview or features.
-- **GIF**: beside the functionality being demonstrated.
-- **Charts**: inside metrics/results sections.
-- **Video thumbnail**: inside demo/tutorial sections (linked, not embedded).
-
-All visual assets must have descriptive alternative text, appropriate licensing and reasonable file sizes.
+- **Index/TOC**: GitHub already renders an automatic Outline — add a manual index only when it provides curated or generated value beyond it (see `information-architecture.md`).
+- **Expandable `<details>`**: for secondary, repetitive content only — never for essentials.
+- **Tables**: only for genuinely multidimensional comparisons; lists for simple data (screen-reader caution).
+- **Badges**: only unique, verifiable, auto-updating information.
+- **Topics**: 5–10 specific terms (editorial default; platform max is 20).
+- **Diátaxis**: when content outgrows its section, move it to the matching `docs/` quadrant and link.
 
 ## Before editing
 
-- Inspect the existing README.
-- Understand the project and its actual contents.
-- Identify the target audience.
-- Check existing directory structures and available assets.
-- Preserve accurate existing information.
+- Inspect the existing README; preserve accurate information.
+- Identify repository type and target audience.
+- Check existing structure and available assets.
 - Identify redundant or outdated material.
-- **Do not invent** features, metrics, certifications, links or project achievements.
+- **Do not invent** features, metrics, certifications, links or achievements.
 
 ## Before finishing
 
-- Review the document hierarchy.
-- Check links and relative paths.
-- Check images and visual placement.
-- Validate factual claims.
-- Check mobile readability.
+- Review heading hierarchy (no skipped levels, one H1).
+- Check links and relative paths resolve.
+- Check every image has purpose-driven `alt` (or `alt=""` if decorative).
+- Validate factual claims and metric dates.
+- Check mobile readability and accessibility.
 - Check privacy.
-- Run available README validation scripts (`scripts/`).
+- Run `scripts/validate_readme.py`.
 - Pass `checklists/quality-gate.md`.
-- Summarize meaningful changes and unresolved issues.
+- Summarize meaningful changes, overrides applied, and unresolved issues.
 
 ## Final principle
 
 > A good README is not the longest, most colorful or most decorated document.
-> It is the document that allows its intended audience to understand, verify and use the repository with the least unnecessary effort.
+> It is the document that allows its intended audience to understand, verify and use the repository — for verifiable reasons, not because it followed a numeric quota.

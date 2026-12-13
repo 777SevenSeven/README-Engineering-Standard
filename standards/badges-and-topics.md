@@ -1,21 +1,21 @@
 # Badges and Topics
 
-Badges must communicate something **verifiable**.
+## Badges
 
-## Recommended categories
+Badges must communicate something **unique, verifiable and current** — not repeat the same fact in different formats.
 
-- Build
-- Tests
-- Coverage
-- License
-- Version
-- Release
-- Deployment
-- Package
-- Documentation
-- Language / Technology
+### Recommended categories
 
-## Organization
+Build · Tests · Coverage · License · Version · Release · Deployment · Package · Documentation · Language/Technology
+
+### Rules (revised in v2.0)
+
+- Evaluate badges by **unique information**, auto-update capability and relevance — there is no verified universal count.
+- 3–5 header badges is a reasonable default; ~7 is a soft ceiling that should trigger review, not rejection.
+- Never duplicate the same indicator (e.g. license badge + license section badge).
+- No outdated numbers, no unverifiable certifications, no popularity-as-quality signals.
+- Prefer badges that update automatically (CI, package registries).
+- Third-party badges must have verifiable origins.
 
 ```markdown
 # Project Name
@@ -23,26 +23,21 @@ Badges must communicate something **verifiable**.
 [![Build](...)](...) [![Tests](...)](...) [![License](...)](...) [![Version](...)](...)
 ```
 
-## Rules
-
-- 3–5 header badges is a good quantity; 7 is the recommended editorial ceiling.
-- Do not repeat the same indicator in different formats.
-- Do not create badges with outdated numbers.
-- Do not confuse popularity with quality.
-- Do not display certifications or statuses that cannot be proven.
-- Third-party badges must have verifiable origins.
-- Prefer badges that update automatically (CI, package registries).
-
 ## GitHub Topics
 
-Repository topics are discovery metadata, separate from README content.
+Repository topics are **discovery metadata**, separate from README content.
 
-Good example:
+**Verified platform rules (GitHub Docs):**
 
-```
-product-management software-engineering open-source python automation
-```
+- Maximum **20 topics** per repository
+- Maximum **50 characters** each
+- Lowercase letters, numbers and hyphens only
+- Topic names are always public, even on private repos
 
-Bad example: `cool`, `best`, `awesome`, or terms that do not help someone find the project.
+**Editorial default:** 5–10 specific, relevant terms. Avoid synonyms stuffing and generic terms (`cool`, `best`, `awesome`).
 
-Target 5–10 specific topics. GitHub allows up to 20.
+Good: `product-management software-engineering open-source python automation`
+
+## Internal tags
+
+Classifications written inside the README (`Python`, `Web Security`, `Beginner`). Default 3–8 per cataloged item.

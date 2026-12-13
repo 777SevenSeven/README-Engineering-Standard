@@ -1,38 +1,33 @@
 # README Engineering Standard
 
-**Version 1.0** — A reusable specification for designing, reviewing and maintaining GitHub README files.
+**Version 2.0** — A reusable specification for designing, reviewing and maintaining GitHub README files, with traceable sources.
 
-[![Standard](https://img.shields.io/badge/standard-v1.0-blue)]()
+[![Standard](https://img.shields.io/badge/standard-v2.0-blue)]()
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A README is not a page to fill — it is a decision to make. This repository is a **documentation engineering standard**: it teaches agents and humans *how to decide what to write, why to write it, and how to verify it is good*.
+A README is not a page to fill — it is a decision to make. This repository is a **documentation quality standard**: it teaches agents and humans *how to decide what to write, why to write it, and how to verify it is good* — with every rule traceable to an official source or explicitly labeled as an editorial heuristic.
 
-Templates show how to write a README. This standard teaches how to **decide**.
+## The three-layer model (new in v2.0)
 
-## What this is
+Research against GitHub Docs, the Google Developer Documentation Style Guide, WCAG 2.2 and Diátaxis showed that numeric "rules" like "max 12 sections" have no official basis. v2.0 therefore separates:
 
-A modular specification covering:
+| Layer | Nature | Enforcement |
+|---|---|---|
+| **1 — Core Standard** (`standards/core-principles.md`) | Rules backed by official sources (GitHub, Google, W3C/WCAG) | Mandatory — violations are defects |
+| **2 — Editorial Defaults** (`standards/quantitative-guidelines.md`) | Heuristic quantities (6–9 sections, 3–5 badges...) | Starting points, not rejection thresholds |
+| **3 — Contextual Overrides** | Exceed any default when content requires it, navigation stays clear, accessibility is preserved, and the decision is justifiable | Agent judgment, documented |
 
-- Quantitative editorial limits (sections, topics, links, images, GIFs, videos)
-- Section architecture and ordering
-- When to create an index / table of contents
-- Visual asset policy (banners, screenshots, GIFs, charts, videos)
-- Link and badge policies
-- Metrics and evidence rules
-- Accessibility, privacy and maintenance
-- Three specialized README models (Project, Profile, Knowledge/Catalog)
-- A 23-point quality gate checklist
-- Automation guidance for validation
+This prevents agents from rejecting an excellent README for having 13 sections or 8 images.
 
 ## Repository types
 
-Not every README has the same purpose. Identify the type **before** writing:
+Identify the type **before** writing:
 
 | Type | Priority |
 |---|---|
 | **Project** | Prove what was built and how it works |
 | **Profile** | Show capability through evidence, not an endless résumé |
-| **Knowledge / Catalog** | Enable finding, understanding, verifying and contributing |
+| **Knowledge / Catalog** | Enable finding, understanding, verifying, contributing |
 | **Library / Framework** | Installation, API, usage, migration |
 | **Research** | Question, method, findings, limitations, reproducibility |
 | **Educational** | Learning objectives, prerequisites, progression, exercises |
@@ -42,31 +37,38 @@ Not every README has the same purpose. Identify the type **before** writing:
 | File | When to consult |
 |---|---|
 | `AGENT_RULES.md` | Always |
-| `standards/quantitative-limits.md` | When deciding element quantities |
-| `standards/section-architecture.md` | When creating or reorganizing sections |
-| `standards/visual-guidelines.md` | When working with images and videos |
-| `standards/link-guidelines.md` | When inserting references |
+| `standards/core-principles.md` | Always — the non-negotiable layer |
+| `standards/quantitative-guidelines.md` | When deciding element quantities |
+| `standards/information-architecture.md` | When creating/reorganizing sections or indexes |
+| `standards/visual-guidelines.md` | When working with images, GIFs, videos |
+| `standards/linking.md` | When inserting references |
 | `standards/badges-and-topics.md` | When adding badges or topics |
 | `standards/metrics-and-evidence.md` | When presenting numbers |
 | `standards/content-formatting.md` | When choosing tables, lists, details blocks |
 | `standards/file-architecture.md` | When organizing the repository |
 | `standards/readme-types.md` | When selecting the README model |
-| `standards/accessibility.md` | Always (accessibility is default) |
+| `standards/accessibility.md` | Always — it is Layer 1 |
 | `standards/privacy.md` | Always |
 | `standards/maintenance.md` | When planning upkeep |
+| `frameworks/` | For platform facts (GitHub Markdown), Diátaxis, WCAG |
 | `templates/` | When starting a README |
 | `checklists/quality-gate.md` | Before finishing |
+| `research/` | To check the evidence behind any rule |
 | `examples/anti-patterns/` | When reviewing recurring problems |
 
 ## Compliance levels
 
-Apply one level per task. Example instruction:
+Apply one level per task. Example:
 
 > `Apply README Engineering Standard — Level 2 — Project README.`
 
-- **Level 1 — Structured**: structure, hierarchy, navigation, essential information.
-- **Level 2 — Professional**: evidence, visual consistency, accessibility, links, maintenance.
-- **Level 3 — Verified**: automated validation, traceable metrics, generated indexes, reproducible docs.
+- **Level 1 — Structured**: Core principles + structure, hierarchy, navigation.
+- **Level 2 — Professional**: + evidence, visual justification, accessibility, links, maintenance.
+- **Level 3 — Verified**: + automated validation, traceable metrics, generated indexes, reproducible docs.
+
+## Rule traceability
+
+Rules in `core-principles.md` carry IDs (`CORE-001`, `VIS-001`, `LINK-002`, `MET-001`, `A11Y-001`, `PRIV-001`, `MNT-001`, `WRT-001`) mapped to their source. `research/` records which practices were **confirmed**, which were **relativized** to editorial defaults, and which were **rejected** — so the standard evolves with evidence, not memory.
 
 ## The ten principles
 
@@ -85,10 +87,10 @@ Apply one level per task. Example instruction:
 
 1. Identify the repository type.
 2. Pick the matching template in `templates/`.
-3. Apply the relevant standards in `standards/`.
-4. Run the creation checklist in `checklists/creation.md`.
-5. Pass the quality gate in `checklists/quality-gate.md` before finishing.
-6. Run `scripts/validate_readme.py` for automated checks where possible.
+3. Apply `core-principles.md` (mandatory) + relevant `standards/`.
+4. Use `quantitative-guidelines.md` as defaults — override with justification when needed.
+5. Run `checklists/creation.md`, then pass `checklists/quality-gate.md`.
+6. Run `scripts/validate_readme.py` for structural checks.
 
 ## License
 

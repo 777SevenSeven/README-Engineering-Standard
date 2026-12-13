@@ -11,9 +11,10 @@ Use before drafting a new README.
 ## 2. Structure
 
 - [ ] Sections follow the visitor journey (understand → value → evidence → find → use)
-- [ ] Section count within editorial limits (see `standards/quantitative-limits.md`)
-- [ ] Heading hierarchy is H1 → H2 → H3, no skipped levels
-- [ ] Index/TOC decision made based on section count and document length
+- [ ] Core principles pass (`standards/core-principles.md`)
+- [ ] Quantities treated as editorial defaults, not quotas (`standards/quantitative-guidelines.md`)
+- [ ] Heading hierarchy semantic, no skipped levels (no arbitrary depth cap)
+- [ ] Index decision accounts for GitHub's automatic Outline — manual index only if it adds curated/generated value
 
 ## 3. Content
 

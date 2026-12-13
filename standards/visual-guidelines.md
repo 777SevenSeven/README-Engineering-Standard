@@ -1,50 +1,58 @@
 # Visual Guidelines
 
-> **The most important rule: every visual element must justify its space.**
+> **The most important rule: every visual element must justify its informational gain.** (VIS-002/003)
+
+Research finding (v2.0): images can *hurt* documentation. An image of text is worse than Markdown; a repeated screenshot adds noise; a GIF that only decorates wastes reader attention. Justify each image by what it communicates that text cannot.
 
 ## Where to place each element
 
 | Element | Position | Function | Rule |
 |---|---|---|---|
-| Banner / Hero image | Right below title and badges | Establish identity, present the product | Never so large it pushes key info below the fold |
-| Screenshots | Overview, Features or the relevant section | Visually prove it works | One image per relevant context; avoid redundant captures |
-| Demonstration GIF | Right after the explanation of the feature shown | Show interaction, flow, behavior | Short, optimized; must not duplicate a screenshot |
-| Charts | Metrics, Results, Progress or analytics sections | Show evolution, distribution, results | Include source, period and methodology when needed |
-| Videos | Demo, Tutorials or Usage sections | In-depth demonstration | Use a clickable thumbnail linking to external video — never embed a player |
+| Banner / Hero | Below title and badges | Establish identity | Never so large it pushes key info below the fold; must add information, not just decoration |
+| Screenshots | Overview, Features, or relevant section | Prove functionality visually | One per relevant context; never duplicate |
+| Demonstration GIF | Right after the explanation of the feature shown | Show interaction/flow | Short, optimized; textual context required alongside (VIS-006) |
+| Charts | Metrics, Results, Progress sections | Show evolution/distribution | Include source, period, methodology |
+| Videos | Demo, Tutorials, Usage | In-depth demonstration | Clickable thumbnail → external video; captions/transcript when applicable (VIS-005) |
 
-## Visual limits
+## What deserves an image
 
-For a conventional README:
+- Architecture/flow diagrams that are hard to express in text (prefer Mermaid when possible — it is text-first and accessible)
+- Screenshots proving a UI works
+- Charts showing data trends
+- GIFs showing interaction that static images cannot
 
-- 1 banner, when needed
-- 1 presentation screenshot
-- 1 demonstration GIF, when interaction is relevant
-- Up to 2 complementary charts
-- Up to 2 video thumbnails
+## What does NOT deserve an image
 
-Practical ceiling: **~4–5 visual elements**, excluding badges and small icons.
+- Text that could be Markdown (VIS-004)
+- Decorative banners with no information
+- Repeated screenshots of the same feature
+- GIFs duplicating a screenshot or a written instruction
+- Images containing the only copy of important information (VIS-002)
 
-A small project may need only 1–2 elements. A textual catalog may be best with **zero images**.
+## Quantity
+
+Defaults (not limits): 1 banner when needed, 1 screenshot, 1 GIF when interaction matters, ≤2 charts, ≤2 video thumbnails. Small projects: 1–2 elements. Textual catalogs: zero may be best. See `quantitative-guidelines.md` and the contextual-override rule.
 
 ## Quality rules
 
-- No merely decorative images.
-- No repeated screenshots of the same functionality.
-- Descriptive `alt` text on every image.
-- Adequate resolution and consistent aspect ratio.
-- Compress images before adding them.
-- No long or heavy GIFs.
-- No charts without caption, source or context.
-- No personal information in screenshots.
-- No third-party images without verifying authorization and attribution.
-- No images hosted on temporary URLs.
+- Descriptive `alt` conveying the image's purpose; `alt=""` only for purely decorative images (VIS-001)
+- Adequate resolution, consistent aspect ratio, compressed files
+- No personal/internal data visible (PRIV-003)
+- No third-party images without authorization/attribution
+- No temporary-hosted assets — store in `docs/assets/`
+- Avoid GIFs with flashes or intense visual changes (VIS-006)
 
 ## Examples
 
 ```markdown
-![Application dashboard showing project metrics](docs/assets/dashboard.png)
+![Dashboard showing monthly active users and retention](docs/assets/dashboard.png)
 ```
 
 ```markdown
-[![Project demonstration](docs/assets/demo-thumbnail.png)](https://www.youtube.com/watch?v=VIDEO_ID)
+<!-- Decorative divider: empty alt is correct -->
+![ ](docs/assets/divider.png)
+```
+
+```markdown
+[![Project demo](docs/assets/demo-thumbnail.png)](https://example.com/video)
 ```
