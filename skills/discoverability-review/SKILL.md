@@ -1,0 +1,114 @@
+---
+name: discoverability-review
+description: Evidence-based discoverability research for GitHub repositories and software products — keyword research validated against real GitHub repos and extension marketplaces, competitive benchmarking, topic analysis, and README/metadata opportunities. Use when asked to research keywords, improve discoverability, analyze competition, optimize topics/names/descriptions, or audit how a project can be found, or when the user invokes /discoverability-review. Never modifies topics or README before presenting evidence and recommendations.
+---
+
+# Discoverability Review
+
+## Mission
+
+Improve how easily a project can be **found, understood, classified and evaluated** — by people, search engines, code platforms and automated discovery tools.
+
+This is not keyword suggestion. Every recommendation must be backed by observable evidence: real repositories, real topics, real marketplace listings, real search behavior.
+
+## Relationship to sibling skills
+
+| Skill | Responsibility |
+|---|---|
+| `/readme` | README quality, structure, presentation |
+| `/seo` | On-page/metadata optimization once keywords are known |
+| `/review` | General quality audit |
+| **`/discoverability-review`** | **Market intelligence**: keyword research, competition, topics, marketplace analysis — feeds better decisions to the others |
+
+## Core principles
+
+1. **Evidence before recommendation.** Never suggest a keyword because it "feels relevant" — verify it exists in popular repos, topics and listings.
+2. **Popularity ≠ efficacy.** Stars, forks and watchers signal interest/activity — they are NOT proof a keyword drove traffic or users. Always separate: term popularity · repo popularity · result relevance · competition · discovery potential.
+3. **Present before modifying.** Never change Topics, names, descriptions or README automatically — present evidence and recommendations first; the owner decides positioning.
+4. **Four keyword layers coexist**: declared (chosen), extracted (system-detected, e.g. GitHub Repo-Topix), suggested (platform-proposed topics), third-party (external indexers/catalogs). Optimize all deliberately.
+5. **Indexing boundaries are real.** GitHub Repository Search covers `in:name`, `in:description`, `in:topics`, `in:readme`. It does NOT index arbitrary file contents — `SKILL.md`, `manifest.json` etc. are discoverable via other mechanisms (external search, agents, marketplaces). Never claim otherwise.
+6. **Store ≠ GitHub.** Extension-store keywords and GitHub keywords are different mechanisms — a term effective in one is not proven effective in the other. Analyze both, compare, don't assume transfer.
+
+## Workflow
+
+### 1. Understand the project
+
+What it does, audience, differentiator, maturity, platforms (GitHub repo? browser extension? package? docs site?), current name/description/topics/README opening.
+
+### 2. Keyword research (external evidence)
+
+For each candidate keyword, search GitHub and the web:
+
+- Repos using the term — count of results, relevance of top hits
+- Popularity signals of found repos: stars, forks, watchers, org ownership, recency
+- Existing GitHub Topics in the category and their repo counts
+- Community terminology (how practitioners actually name things)
+- For extensions: store listings, categories, competitor descriptions
+
+Record: query used, date, result counts. Never invent search volumes.
+
+### 3. Classify findings
+
+| Classification | Meaning |
+|---|---|
+| High relevance | Describes the project directly |
+| Good opportunity | Strong relation + discovery potential |
+| Low priority | Too generic or non-discriminative |
+| Not recommended | Irrelevant, misleading, or manipulation-bait |
+
+Identify: high-volume terms · niche terms with highly relevant repos · emerging terms · overly generic terms · differentiating specific terms.
+
+### 4. Analyze GitHub Topics
+
+For each current/suggested topic: repo count, popularity of top repos, semantic fit, redundancy, ecosystem opportunities. Recommend only topics that truthfully represent the project — popularity alone never justifies a topic.
+
+### 5. Audit discovery surfaces
+
+- **Repo metadata**: name, description, topics
+- **README**: H1, opening, headings, keywords distribution, links
+- **Other public files** (`SKILL.md`, `AGENTS.md`, `manifest.json`, `package.json`, `pyproject.toml`, docs) — evaluate as *separate* discovery surfaces; state which mechanism could find them
+
+### 6. Marketplace analysis (extensions/products)
+
+When `manifest.json` or store presence exists, analyze Chrome Web Store, Edge Add-ons, Firefox Add-ons and compatible stores:
+
+- Competitor names, short/full descriptions, categories, visible search terms
+- Ratings, user counts, positioning patterns
+- Store-specific keyword fields (e.g. Edge allows up to 7 unique search terms; Chrome warns against keyword stuffing)
+- Compare store terminology vs GitHub terminology — look for consistent cross-platform strategies, don't assume they transfer
+
+Load `references/marketplace-discovery.md` for platform specifics.
+
+### 7. Report
+
+Produce the structured report (template: `references/report-template.md`):
+
+A. **Diagnosis** — how the project is currently discoverable + limitations
+B. **Keyword research** — table: keyword · relevance · competition · evidence · recommendation
+C. **Competitive benchmark** — relevant repos with links, stars, forks, patterns
+D. **GitHub Topics** — current, suggestions, justifications
+E. **README** — title/description/headings/content opportunities
+F. **Marketplaces** — store vs repo comparison when applicable
+G. **Action plan** — changes by priority, expected impact, effort
+H. **Sources** — official docs, articles, repos, product pages consulted
+
+Separate **verified facts**, **estimates** and **hypotheses** explicitly.
+
+## Prohibited
+
+Keyword stuffing · irrelevant popular topics · invented search volumes · popularity-as-efficacy claims · claiming GitHub indexes arbitrary files · assuming store keywords transfer to GitHub · auto-modifying metadata before presenting evidence · platform-policy-violating terms.
+
+## Continuous learning
+
+After each review: record patterns found, recommendations that proved useful, good implementations worth keeping, discarded suggestions, cross-project comparisons. Update examples/criteria only on **recurring patterns with sufficient evidence** — never rewrite rules from a single observation.
+
+## References (load on demand)
+
+- `references/marketplace-discovery.md` — Chrome/Edge/Firefox store discovery rules
+- `references/report-template.md` — full report structure
+- `research/discoverability-sources.md` — official sources incl. Repo-Topix
+- Sibling skills: `/seo` (apply findings), `/review` (audit), `/readme` (implement)
+
+## Final principle
+
+The goal is not a README that *looks* optimized — it is a project that is genuinely easier to find, understand, classify and evaluate by every discovery mechanism that matters.

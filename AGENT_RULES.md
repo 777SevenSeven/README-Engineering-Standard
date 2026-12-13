@@ -40,6 +40,7 @@ The README must serve its intended audience, not merely look visually impressive
 - **`/SEO`** (`skills/seo/SKILL.md`): when asked to optimize discoverability, keywords, topics, repo description or search visibility. Follow its P0→P2 priority: metadata (name/description/topics) first, then README opening, then content, then external, then measurement. Never sacrifice readability/credibility for keywords.
 - **`/Acessibilidade`** (`skills/accessibility/SKILL.md`): when asked to review or improve accessibility. WCAG 2.2-based; fix P0 barriers first (info trapped in images/color/media, missing alt text). Never invent alt text or accessibility claims.
 - **`/review`** (`skills/review/SKILL.md`): when asked to audit, evaluate or give feedback on a README/repo/docs. Read-only by default; evidence-based findings with P0–P3 priorities; delegates discoverability and accessibility dimensions to `/SEO` and `/Acessibilidade`.
+- **`/discoverability-review`** (`skills/discoverability-review/SKILL.md`): when asked to research keywords, analyze competition, improve topics/names/descriptions, or audit how a project can be found (GitHub + app stores). Evidence-first: verifies terms against real repos/topics/listings; never modifies metadata before presenting recommendations.
 
 ## Before editing
 

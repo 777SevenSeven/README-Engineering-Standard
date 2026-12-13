@@ -96,6 +96,7 @@ Prefer native Markdown; avoid unnecessary HTML or complex formatting that reduce
 This skill owns overall creation and structure. Delegate specialized concerns:
 
 - `seo` → repo discoverability, About description, Topics, keywords, search presentation
+- `discoverability-review` → keyword research, competition benchmarks, app-store/marketplace analysis
 - `accessibility` → alt text, document structure, tables, links, inclusive content
 - `review` → comprehensive quality assessment and evidence-based findings
 
