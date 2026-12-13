@@ -70,9 +70,8 @@ Specialized agent modules invoked on demand:
 |---|---|
 | `/SEO` (`skills/seo/SKILL.md`) | Discoverability: repo metadata, topics, keywords, README opening, external SEO, measurement |
 | `/Acessibilidade` (`skills/accessibility/SKILL.md`) | Accessibility: WCAG 2.2-based review of Markdown, images, media, links, `ACCESSIBILITY.md` |
+| `/review` (`skills/review/SKILL.md`) | Audit: evidence-based review of repos/READMEs — read-only by default, orchestrates `/SEO` + `/Acessibilidade` |
 | `/README` (`skills/readme/SKILL.md`) | Structure, content and presentation — the base standard |
-
-Planned: `/REVIEW`.
 
 SEO and accessibility are complementary, not competing: SEO optimizes being **found**; accessibility guarantees the found content can be **understood and used**.
 

@@ -34,6 +34,8 @@ This skill orchestrates; it does not duplicate sibling skills. When the task inv
 - **SEO/discoverability** — repo name, About description, Topics, keywords, search visibility, traffic → `skills/seo/SKILL.md` (`/SEO`)
 - **Accessibility** — alt text, heading structure, color, emoji, media alternatives, accessibility review → `skills/accessibility/SKILL.md` (`/Acessibilidade`)
 
+For **audits and reviews** (not creation), use `skills/review/SKILL.md` (`/review`) — it orchestrates all three.
+
 ### 4. Apply base standards
 
 Read on demand: `standards/information-architecture.md`, `visual-guidelines.md`, `linking.md`, `badges-and-topics.md`, `metrics-and-evidence.md`, `content-formatting.md`, `file-architecture.md`, `accessibility.md`, `privacy.md`, `maintenance.md`.
