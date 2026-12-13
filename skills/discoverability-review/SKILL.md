@@ -47,6 +47,16 @@ For each candidate keyword, search GitHub and the web:
 
 Record: query used, date, result counts. Never invent search volumes.
 
+### 2b. Keyword intelligence & competitive SEO
+
+After raw keyword discovery, run the competitive layer (`references/keyword-intelligence.md`):
+
+- **Competitive analysis** — for each candidate term: number of competing repos/extensions, top competitors and positions, their popularity signals, how they use the term across titles/descriptions/READMEs/topics/store metadata, and whether they solve the same problem.
+- **Four-dimension assessment** — demand · competition · relevance · intent (+ discoverability potential) → comparative ranking: recommended / secondary / experimental / unsuitable.
+- **Category vs query** — distinguish market category labels ("Developer Tools", ~28k extensions) from actual user search queries; problem-oriented terms ("F12 not working") often beat category terms on intent-match and competition.
+- **Cross-platform transfer** — validate each keyword per platform (Chrome/Edge/Firefox/Google/GitHub/directories); never assume a store keyword works on GitHub or vice versa.
+- **Extension directories/aggregators** — investigate specialized listing/analytics sites as both discovery channels and competitive data sources; record which keywords they associate with the product.
+
 ### 3. Classify findings
 
 | Classification | Meaning |
@@ -105,6 +115,7 @@ After each review: record patterns found, recommendations that proved useful, go
 ## References (load on demand)
 
 - `references/marketplace-discovery.md` — Chrome/Edge/Firefox store discovery rules
+- `references/keyword-intelligence.md` — competitive keyword analysis, four-dimension assessment, cross-platform transfer, category-vs-query distinction
 - `references/report-template.md` — full report structure
 - `research/discoverability-sources.md` — official sources incl. Repo-Topix
 - Sibling skills: `/seo` (apply findings), `/review` (audit), `/readme` (implement)

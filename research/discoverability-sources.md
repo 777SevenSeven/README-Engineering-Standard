@@ -15,6 +15,11 @@ Official sources and technical references behind the `/discoverability-review` s
 - [Publish a Microsoft Edge extension](https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/publish-extension) — dedicated search-terms field, up to 7 unique terms
 - [Firefox Add-ons](https://extensionworkshop.com/) — tags/categories discovery model
 
+## Extension directories & aggregators
+
+- Extension analytics/listing directories (e.g. Extpose/ExtOps-style sites) — reveal which keywords aggregators associate with a product, category sizes (e.g. ~28k extensions in "Developer Tools"), competitor positioning and install/rating comparisons. Treat as discovery channels AND competitive data sources.
+- Category labels ≠ search queries — a store category is a browsing shelf, not a user query.
+
 ## Agent skills discovery
 
 - [Agent Skills specification](https://agentskills.io/specification) — `name`/`description` frontmatter drives agent activation decisions
