@@ -55,7 +55,7 @@ Identify the type **before** writing:
 | `checklists/quality-gate.md` | Before finishing |
 | `checklists/seo-quality-gate.md` | When running the `/SEO` module |
 | `checklists/accessibility-gate.md` | When running the `/Acessibilidade` module |
-| `skills/seo/references/discoverability.md` | When optimizing discoverability (via `/SEO`) |
+| `skills/seo/references/` | When optimizing discoverability (via `/SEO`) |
 | `skills/accessibility/references/markdown-accessibility.md` | When reviewing accessibility (via `/Acessibilidade`) |
 | `skills/accessibility/SKILL.md` | When invoked as `/Acessibilidade` |
 | `skills/seo/SKILL.md` | When invoked as `/SEO` |

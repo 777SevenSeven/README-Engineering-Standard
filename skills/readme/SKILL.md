@@ -27,18 +27,23 @@ This skill is the entry point of the **README Engineering Standard**. It orchest
 
 `templates/` — project, profile, catalog, library, research.
 
-### 3. Apply standards
+### 3. Delegate specialized concerns
+
+This skill orchestrates; it does not duplicate sibling skills. When the task involves them, follow the sibling SKILL.md workflow rather than improvising:
+
+- **SEO/discoverability** — repo name, About description, Topics, keywords, search visibility, traffic → `skills/seo/SKILL.md` (`/SEO`)
+- **Accessibility** — alt text, heading structure, color, emoji, media alternatives, accessibility review → `skills/accessibility/SKILL.md` (`/Acessibilidade`)
+
+### 4. Apply base standards
 
 Read on demand: `standards/information-architecture.md`, `visual-guidelines.md`, `linking.md`, `badges-and-topics.md`, `metrics-and-evidence.md`, `content-formatting.md`, `file-architecture.md`, `accessibility.md`, `privacy.md`, `maintenance.md`.
 
-Delegate when relevant: `/SEO` for discoverability, `/Acessibilidade` for accessibility review.
-
-### 4. Checklists
+### 5. Checklists
 
 - Before drafting: `checklists/creation.md`
 - Before finishing: `checklists/quality-gate.md` (23 checks, all must pass)
 
-### 5. Validate & report
+### 6. Validate & report
 
 Run `scripts/validate_readme.py`. Summarize changes, overrides applied, unresolved issues.
 
