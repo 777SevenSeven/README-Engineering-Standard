@@ -120,6 +120,7 @@ Rules in `core-principles.md` carry IDs (`CORE-001`, `VIS-001`, `LINK-002`, `MET
 
 - [Growth-Engineering-Standard](https://github.com/777SevenSeven/Growth-Engineering-Standard) — market discovery, keywords, store listings, distribution execution (where to grow)
 - [Browser-Extension-Engineering-Standard](https://github.com/777SevenSeven/Browser-Extension-Engineering-Standard) — extension code quality: versioning, code-level i18n, accessibility, security, compatibility, testing, product analytics (how well it's built)
+- [Browser-Extension-QA](https://github.com/777SevenSeven/Browser-Extension-QA) — behavioral validation: functional/UI/storage/analytics/accessibility/cross-browser/regression evidence (whether it works)
 - [Release-Safety-Standard](https://github.com/777SevenSeven/Release-Safety-Standard) — delivery safety: git governance, feature lifecycle, release management, rollback, disaster recovery
 
 ## License
