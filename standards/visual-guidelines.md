@@ -29,6 +29,17 @@ Research finding (v2.0): images can *hurt* documentation. An image of text is wo
 - GIFs duplicating a screenshot or a written instruction
 - Images containing the only copy of important information (VIS-002)
 
+## Chart type guidance
+
+- **Radar / spider chart** — best for *multidimensional distribution* across 3+ categories (e.g. progress per category, skill profile). Rules:
+  - Plot **percentages/completion**, not absolute counts — the shape shows balance, the table below carries the absolute numbers.
+  - Static SVG (no JS), light card background or transparent, thin grid rings (e.g. 20–100%), translucent fill, legible axis labels with values.
+  - Keep the data table adjacent — the chart complements, never replaces, precise figures.
+  - Regenerate from the same data source as the statistics so the visual never drifts from the numbers.
+  - Avoid when categories < 3 (a bar/table is clearer) or when one axis dominates so completely that the shape degenerates into a sliver — in that case a simple bar chart communicates better.
+- **Bar chart** — best for comparing a single metric across a few items.
+- **Line chart** — best for trends over time; always label the period.
+
 ## Quantity
 
 Defaults (not limits): 1 banner when needed, 1 screenshot, 1 GIF when interaction matters, ≤2 charts, ≤2 video thumbnails. Small projects: 1–2 elements. Textual catalogs: zero may be best. See `quantitative-guidelines.md` and the contextual-override rule.
