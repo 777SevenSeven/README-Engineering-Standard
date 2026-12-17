@@ -60,3 +60,15 @@ Use `<details>` when:
 ## Headings style
 
 Prefer sentence case (`## Installation`, `## How to use`) as an editorial default — but respect an existing consistent convention in the repository.
+
+## Closing call-to-action (optional)
+
+Public portfolio/catalog READMEs may end with a single star-request CTA, placed **after all substantive content** and before the license/footer:
+
+> Like what you see? If this project helps you ..., consider giving it a star — it helps others find it too.
+
+Rules:
+
+- At most one per README; the middle sentence must name the repo's actual value (learning catalog, solutions portfolio, tool…).
+- Never replaces methodology, license or footer navigation — it sits between them.
+- Skip entirely for private, internal or enterprise documentation.
