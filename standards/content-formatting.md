@@ -20,6 +20,22 @@ Tables are appropriate for **three or more related pieces of information per ite
 - Explanations → paragraphs
 - Large datasets → separate files with an index, not giant README tables
 
+## Table size thresholds
+
+Row count drives presentation, not just column count:
+
+| Rows | Recommended presentation |
+|---|---|
+| 1–30 | Table directly in the README — prioritize immediate reading |
+| 31–50 | Consider grouping by category or `<details>` |
+| 51–100 | Collapsible (`<details>`/`<summary>`) recommended |
+| 100+ | Collapsible sections or separate pages/files with an index |
+
+Two rules:
+
+- **Item count ≠ visual space.** A 5-column table with 30 rows occupies more vertical space than a 3-column table with 50 rows. Judge by rendered height, not raw row count.
+- **Never hide achievements inside collapsed sections.** Keep the aggregate visible in the `<summary>` or surrounding text (e.g. `C (25) — 100% of the track 🏆`), preserving the impact of the accomplishment without a wall of rows.
+
 ## When to use expandable content
 
 Use `<details>` when:
