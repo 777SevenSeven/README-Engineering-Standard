@@ -31,6 +31,39 @@ Research finding (v2.0): images can *hurt* documentation. An image of text is wo
 
 ## Chart type guidance
 
+**Golden rule: a chart must answer a question a table or KPI cannot answer as well.** If the table already communicates it, skip the chart.
+
+### Chart tiers
+
+| Tier | Chart types | Use for |
+|---|---|---|
+| **S** | Radar, Bar, Line, Stacked Bar | Distribution across categories; comparisons; trends over time; composition |
+| **A** | Donut, Heatmap, Treemap, Funnel | Proportions; activity/frequency; file/module distribution; process stages |
+| **B** | Scatter, Box Plot, Sankey, Network | Correlations; statistical spread; flows; relationships — only when the project genuinely needs them |
+| **C — avoid** | 3D charts, gauge charts, pies with many slices, decorative charts | Hard to read, wastes space, or carries no quantitative meaning |
+
+### Information tiers (what deserves README space)
+
+| Tier | Information | Examples |
+|---|---|---|
+| **S** | Measurable results, progress, applied skills, verifiable evidence | Problems solved, rankings, certifications, demos |
+| **A** | Distribution, history, technical complexity, comparisons | Category/difficulty/language breakdowns, Big-O, before/after |
+| **B** | Operational/secondary info | File counts, experimental tech — only with context |
+| **C — avoid** | Vanity metrics, context-free numbers, redundancy | Raw LOC, stars, commits treated as quality; three charts of the same metric |
+
+Commits, stars and lines of code are not inherently bad — the problem is presenting them as quality indicators without context.
+
+### Visual density targets (editorial defaults, not limits)
+
+- **6–10** headline indicators (KPIs, achievements)
+- **2–4** charts, each answering a *different* question
+- **3–6** independent data dimensions (language, difficulty, category, time…)
+- **1–3** detailed tables (inventories, comparisons, docs)
+
+Indicators ≠ dimensions ≠ charts: you can have 10 KPIs and 2 charts. Distinguish them — a KPI is a number, a dimension is an axis of analysis, a chart is a visual encoding of a dimension.
+
+### Chart-type specifics
+
 - **Radar / spider chart** — best for *multidimensional distribution* across 3+ categories (e.g. progress per category, skill profile). Rules:
   - Plot **percentages/completion**, not absolute counts — the shape shows balance, the table below carries the absolute numbers.
   - Static SVG (no JS), light card background or transparent, thin grid rings (e.g. 20–100%), translucent fill, legible axis labels with values.
@@ -42,7 +75,7 @@ Research finding (v2.0): images can *hurt* documentation. An image of text is wo
 
 ## Quantity
 
-Defaults (not limits): 1 banner when needed, 1 screenshot, 1 GIF when interaction matters, ≤2 charts, ≤2 video thumbnails. Small projects: 1–2 elements. Textual catalogs: zero may be best. See `quantitative-guidelines.md` and the contextual-override rule.
+Defaults (not limits): 1 banner when needed, 1 screenshot, 1 GIF when interaction matters, 2–4 charts (each answering a different question — see chart tiers above), ≤2 video thumbnails. Small projects: 1–2 elements. Textual catalogs: zero may be best. See `quantitative-guidelines.md` and the contextual-override rule.
 
 ## Quality rules
 
